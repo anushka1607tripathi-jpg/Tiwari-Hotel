@@ -1,0 +1,6 @@
+{
+  "name": "Tiwari Hotel — Traditional Indian Sweets, Bada Fuhara, Jabalpur",
+  "description": "Traditional Indian sweet shop at Bada Fuhara, In Front of Hanuman Mandir, Jabalpur. Serving 100% pure desi ghee mithai, fresh daily batches, and festive boxes from 9:00 AM to 12:00 AM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
